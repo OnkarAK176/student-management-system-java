@@ -5,12 +5,14 @@ public class Student {
     private String name;
     private int age;
     private String course;
+    private String batch;
 
-    public Student(int id, String name, int age, String course) {
+    public Student(int id, String name, int age, String course, String batch) {
         this.id = id;
         this.name = name;
         this.age = age;
         this.course = course;
+        this.batch= batch;
     }
 
     public int getId() {
