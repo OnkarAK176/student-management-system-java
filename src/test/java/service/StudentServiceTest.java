@@ -13,12 +13,12 @@ class StudentServiceTest {
     @BeforeEach
     void setup() {
         service = new StudentService();
-        service.addStudent(new Student(1, "Onkar", 21, "CSE"));
+        service.addStudent(new Student(1, "Onkar", 21, "CSE", "Batch A"));
     }
 
     @Test
     void testAddStudent() {
-        service.addStudent(new Student(2, "Rahul", 22, "IT"));
+        service.addStudent(new Student(2, "Rahul", 22, "IT", "Batch B"));
         assertEquals(2, service.getAllStudents().size());
     }
 
@@ -27,6 +27,7 @@ class StudentServiceTest {
         Student student = service.getStudentById(1);
         assertNotNull(student);
         assertEquals("Onkar", student.getName());
+        assertEquals("Batch A", student.getBatch());
     }
 
     @Test

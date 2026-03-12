@@ -31,6 +31,10 @@ public class Student {
         return course;
     }
 
+    public String getBatch() {
+        return batch;
+    }
+
     public void setName(String name) {
         this.name = name;
     }
